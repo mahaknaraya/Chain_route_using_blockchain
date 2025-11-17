@@ -1,0 +1,57 @@
+# depslib dependency file v1.0
+1763057921 source:d:\ds project\chainroute\main.c
+	<stdio.h>
+	<stdlib.h>
+	"network.h"
+	"simulation.h"
+	"blockchain.h"
+	"networkGraph.h"
+
+1759666055 d:\ds project\chainroute\network.h
+
+1759666055 source:d:\ds project\chainroute\network.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"network.h"
+
+1763056847 d:\ds project\chainroute\simulation.h
+	<stdbool.h>
+	"blockchain.h"
+	"network.h"
+
+1763057009 source:d:\ds project\chainroute\simulation.c
+	<stdio.h>
+	<stdlib.h>
+	<float.h>
+	<stdbool.h>
+	<string.h>
+	"simulation.h"
+
+1763056465 source:d:\ds project\chainroute\blockchain.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<time.h>
+	"blockchain.h"
+	"sha256.h"
+
+1763056190 d:\ds project\chainroute\blockchain.h
+	<time.h>
+
+1747163419 source:d:\ds project\chainroute\sha256.c
+	<stdlib.h>
+	<memory.h>
+	"sha256.h"
+
+1747163432 d:\ds project\chainroute\sha256.h
+	<stddef.h>
+
+1763057921 d:\ds project\chainroute\networkgraph.h
+	"network.h"
+
+1763057921 source:d:\ds project\chainroute\networkgraph.c
+	<stdio.h>
+	<stdlib.h>
+	"network.h"
+
